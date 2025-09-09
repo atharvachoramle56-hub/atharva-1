@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Types Example</title>
+
+    
+    <style>
+        
+        .internal-text {
+            color: navy;
+            font-size: 18px;
+            background-color: #f0f0f0;
+            padding: 10px;
+            border-radius: 8px;
+        }
+    </style>
+
+    
+    <link rel="stylesheet" type="text/css" href="external.css">
+</head>
+<body>
+    
+    <h1 style="color: darkred; text-align: center;">
+        Example of Inline and Internal CSS
+    </h1>
+
+    <h2 style="color: darkred; text-align: center;">Inline</h2>
+    <p class="internal-text">
+       Inline CSS means writing the CSS styles directly inside an HTML element using the style attribute.
+It applies only to that specific element. 
+    </p>
+
+    <h2 style="color: darkred;text-align: center;">Internal</h2>
+    <p class="external-text">
+        Internal CSS means writing CSS rules inside the same HTML file, but inside the style tag, which is placed inside the <head> section.
+
+It allows you to style multiple elements on a single page, without using an external stylesheet.
+    </p>
+</body>
+</html>
