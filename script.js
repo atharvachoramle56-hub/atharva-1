@@ -7,7 +7,7 @@ const dayTotal = document.getElementById('day-total');
 const monthTotal = document.getElementById('month-total');
 const yearTotal = document.getElementById('year-total');
 
-// Load existing data
+
 let expenses = JSON.parse(localStorage.getItem('expenses')) || [];
 
 function saveData() {

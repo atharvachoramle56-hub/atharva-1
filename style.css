@@ -1,8 +1,4 @@
-/* ================================
-   ✨ Smart Expense Tracker Styling
-   ================================ */
 
-/* --- Global Reset --- */
 * {
   margin: 0;
   padding: 0;
@@ -20,7 +16,7 @@ body {
   padding-bottom: 60px;
 }
 
-/* --- Header --- */
+
 h1 {
   margin-top: 1.5rem;
   font-size: 2rem;
@@ -29,7 +25,7 @@ h1 {
   text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.1);
 }
 
-/* --- Input Section --- */
+
 input, button {
   border: none;
   outline: none;
@@ -64,7 +60,6 @@ button:hover {
   transform: translateY(-2px);
 }
 
-/* --- Expense List Section --- */
 h2 {
   margin-top: 2rem;
   color: #1e40af;
@@ -103,7 +98,7 @@ tr:hover {
   transition: 0.3s;
 }
 
-/* --- Totals Section --- */
+
 .totals {
   background: #ffffff;
   padding: 1.2rem 2rem;
@@ -120,7 +115,7 @@ tr:hover {
   color: #1e3a8a;
 }
 
-/* --- Navigation Buttons --- */
+
 nav button {
   margin: 10px 6px;
   background: #f1f5ff;
@@ -134,7 +129,7 @@ nav button:hover {
   color: white;
 }
 
-/* --- Monthly/Yearly Summary Table --- */
+
 .summary-table {
   width: 80%;
   max-width: 600px;
@@ -167,7 +162,7 @@ nav button:hover {
   background: #e0ecff;
 }
 
-/* --- Back Button --- */
+
 .back-btn {
   display: inline-block;
   margin-top: 1rem;
@@ -186,7 +181,7 @@ nav button:hover {
   transform: translateY(-2px);
 }
 
-/* --- Footer --- */
+
 footer {
   text-align: center;
   margin-top: 2rem;
