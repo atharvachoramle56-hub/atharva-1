@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yearly Summary</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>📅 Yearly Expense Summary</h1>
+    <table id="year-table">
+      <thead>
+        <tr>
+          <th>Year</th>
+          <th>Total (₹)</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <button onclick="window.location.href='index.html?reload=' + new Date().getTime()">⬅ Back to Home</button>
+
+  </div>
+
+  <script>
+    const yearTableBody = document.querySelector('#year-table tbody');
+    const expenses = JSON.parse(localStorage.getItem('expenses')) || [];
+
+    const yearlyTotals = {};
+
+    expenses.forEach(exp => {
+      const d = new Date(exp.date);
+      const y = d.getFullYear();
+      yearlyTotals[y] = (yearlyTotals[y] || 0) + exp.amount;
+    });
+
+    for (const year in yearlyTotals) {
+      const row = document.createElement('tr');
+      row.innerHTML = `<td>${year}</td><td>₹${yearlyTotals[year]}</td>`;
+      yearTableBody.appendChild(row);
+    }
+  </script>
+</body>
+</html>
